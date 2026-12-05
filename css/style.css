@@ -183,3 +183,4 @@ legend{font-size:var(--t-lg);font-weight:700;margin-bottom:var(--s4);line-height
 .two>*,.hero__grid>*,.qwrap{min-width:0}
 .result h2{font-size:var(--t-xl)}
 .prose{min-width:0;max-width:100%}
+pre.code{padding-top:2.6rem}
