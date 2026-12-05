@@ -163,7 +163,7 @@ legend{font-size:var(--t-lg);font-weight:700;margin-bottom:var(--s4);line-height
 .ftr ul{list-style:none;padding:0;margin:0;display:flex;gap:var(--s4);flex-wrap:wrap}
 
 @media (max-width:900px){
-  .hero__grid,.two{grid-template-columns:1fr}
+  .hero__grid,.two{grid-template-columns:minmax(0,1fr)}
   .sticky{position:static}
   .hero{padding:var(--s7) 0 var(--s6)}
 }
@@ -179,3 +179,7 @@ legend{font-size:var(--t-lg);font-weight:700;margin-bottom:var(--s4);line-height
 @media (min-width:721px){.hdr__tools{margin-inline-start:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover,.btn:hover{transform:none}}
 @media print{.hdr,.ftr,.pager,.lessonbar{display:none}}
+
+.two>*,.hero__grid>*,.qwrap{min-width:0}
+.result h2{font-size:var(--t-xl)}
+.prose{min-width:0;max-width:100%}
